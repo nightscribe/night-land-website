@@ -18,8 +18,10 @@ The Heresy of Scyrr stories are added to the Last Redoubt index page. Links chec
     Marks Part II: Existing links checked.
     Changed the color of unlinked h5 in Last Redoubt color scheme. Looks OK in this usage. I'll see if it looks OK on other pages.
     Header images chosen for "Out", although I could have picked other pieces from the graphic novel "Siege of Humanity" equally well. Copyright and links.
+    Added artwork and copyright notices therefore for "Kiss".
+    I'm not sure what to use for header illos for "Marks" yet. I don't know where Andy got the illo he used to represent Cahaire, so I have to substitute.
 
     To do:
-    Artwork links. Artwork copyright for "Kiss" and "Marks".
+    Artwork links. Artwork copyright for and "Marks".
     The Table of Contents header should probably be an h5 instead, I'm thinking, but that would be a change for every story page with a TOC. Not done yet. 
 
