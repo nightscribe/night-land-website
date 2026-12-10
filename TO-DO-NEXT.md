@@ -1,8 +1,8 @@
 # Night Land Website
 
-2026-12-8
+2026-12-9
 
-Added text of "Jewel" part 2.
+Proofread "Jewel" Part 1. I think perhaps it should be broken into four parts; it's long.
 
 TO DO NEXT:
     Decide which image to use for the "Jewel" parts. The black-white-red is creepier but doesn't catch the darkness. Maybe I'll test a few alterations.
