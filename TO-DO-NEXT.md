@@ -1,10 +1,17 @@
 # Night Land Website
 
-2026-12-10
+2026-12-12
 
-Proofread "Jewel" Part 2.
+Added text for "The Astronomer" part 1 and linked from the Last Redoubt subindex.
 
 TO DO NEXT:
-    Header images. I'm experimenting with a new one now that it's finally occurred to me where this particular Eater probably came from. The art will make the suggestion.
+    Add text for "The Astronomer" parts 2, part 3 if I decide on 3 parts.
+    Check links part 1.
+    Check links part 2.
+    Chack links part 3, if such.
+    Check pics.
+    Proofread part 1.
+    Proofread part 2.
+    Proofread part 3.
 
     
