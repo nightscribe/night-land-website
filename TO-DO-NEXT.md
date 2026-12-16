@@ -1,10 +1,10 @@
 # Night Land Website
 
-2026-12-15
+2026-12-16
 
-Added text for "The Astronomer" part 2. Proofread both parts.
+Added text for "Minotaur" part 1. Linked from Last Redoubt subindex.
 
 TO DO NEXT:
-    Add header pics.
+    Add text for part 2.
 
     
