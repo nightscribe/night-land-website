@@ -1,10 +1,9 @@
 # Night Land Website
 
-2026-12-16
+2026-12-17
 
-Added text for "Minotaur" part 1. Linked from Last Redoubt subindex.
+    Created "Minotaur" part 2 and added text.
 
 TO DO NEXT:
-    Add text for part 2.
-
+    Proofread "Minotaur", both parts, and add footer links between existing Pallin stories in related files.
     
