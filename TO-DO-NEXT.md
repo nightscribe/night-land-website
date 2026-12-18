@@ -1,9 +1,11 @@
 # Night Land Website
 
-2026-12-17
+2026-12-18
 
-    Created "Minotaur" part 2 and added text.
+    Proofread the beginning of "Minotaur" Part 1.
 
 TO DO NEXT:
-    Proofread "Minotaur", both parts, and add footer links between existing Pallin stories in related files.
+    Considering making 3 parts of this one. It's long. Part II would start with "The Watcher of the South..."
+
+    Break it up, if that's what I decide. Proofread remaining parts.
     
