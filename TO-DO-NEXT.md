@@ -1,11 +1,10 @@
 # Night Land Website
 
-2026-12-18
+2026-12-19
 
-    Proofread the beginning of "Minotaur" Part 1.
+    Split "Minotaur" into 3 parts instead of 2.
+    Proofread.
 
 TO DO NEXT:
-    Considering making 3 parts of this one. It's long. Part II would start with "The Watcher of the South..."
-
-    Break it up, if that's what I decide. Proofread remaining parts.
+    Add images and copyright notices therefor.
     
