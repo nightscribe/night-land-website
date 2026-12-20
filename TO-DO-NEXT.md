@@ -2,9 +2,7 @@
 
 2026-12-19
 
-    Split "Minotaur" into 3 parts instead of 2.
-    Proofread.
+    Added header illos and copyright notices for "Minotaur".
 
 TO DO NEXT:
-    Add images and copyright notices therefor.
-    
+    "Heaven Sent".
