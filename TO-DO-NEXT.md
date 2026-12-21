@@ -1,8 +1,8 @@
 # Night Land Website
 
-2026-12-19
+2026-12-20
 
-    Added header illos and copyright notices for "Minotaur".
+    Text transfer and proofreading of "Little Watcher" part 1.
 
 TO DO NEXT:
-    "Little Watcher".
+    "Little Watcher" part 2; header pics; copyright notices; links from Last Redoubt subindex.
