@@ -1,8 +1,10 @@
 # Night Land Website
 
-2026-12-22
+2026-12-23
 
-    I used Stephen Fabian's  "Watcher of the South" for the header illustration of part 1 of "Little Watcher", and Brett Davidson's own "Little Watcher" sketch for part 2. Copyright notices.
+    Transferred text of "Eikon" part 1. Linked from the Last Redoubt subindex. Proofread. 
 
 TO DO NEXT:
-    Next: "Eikon".
+    Next: "Eikon" part 2. And if I'm going to treat Eikon as a Pallin story -- and he's in it, if not the main character, so I will -- then it needs adding to the Series nav of "The Astronomer", "Minotaur", and "Little Watcher".
+    I need to add this whole set to Brett's Night Wright page.
+    "Eikon" part 2. "Eikon" part 3. Header illos.
