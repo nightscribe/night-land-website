@@ -13,3 +13,4 @@ TO DO NEXT:
     Proofread Heaven Sent, all parts. Link from Last Redoubt subindex. Link to Gregg Marchese's Night Wrights page if it exists; if not, make and do so. Check links.
     Change header illos. Check copyright notices.
     Then Beyond.
+    Remember to link the poem.
