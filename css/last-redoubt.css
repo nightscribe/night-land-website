@@ -236,7 +236,8 @@ main p.centered {
   text-align: center;
 }
 
-main .set-apart, main .telepathy {
+main .set-apart,
+main .telepathy {
   font-style: italic;
 }
 

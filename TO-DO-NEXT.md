@@ -1,16 +1,15 @@
 # Night Land Website
 
-2026-12-29
+2026-12-30
 
     Happy Epiphany!
-    Text transfer of Luminous Mist I: Heaven Sent part IV.
-    Corrected errors in previous tables of contents.
-    Added an italicized 'telepathy' class to SCSS.
+    Added links to Brett's Night Wright page for all the stories except _Anima_, which isn't up yet. Note that no Night Wright pages are properly formatted yet.
+    Added "Eikon" to the series tables of contents for all the parts of "The Astronomer", "Minotaur", and "Little Watcher".
 
 TO DO NEXT:
-    Proofread Eikon. Add header illos. And if I'm going to treat Eikon as a Pallin story -- and he's in it, if not the main character, so I will -- then it needs adding to the Series nav of "The Astronomer", "Minotaur", and "Little Watcher".
-    I need to add this whole set to Brett's Night Wright page.
-    Proofread Heaven Sent, all parts. Link from Last Redoubt subindex. Link to Gregg Marchese's Night Wrights page if it exists; if not, make and do so. Check links.
+    Add header illos for "Eikon".
+    Proofread "Heaven Sent", all parts. Link from Last Redoubt subindex. Link to Gregg Marchese's Night Wrights page if it exists; if not, make and do so. Check links.
     Change header illos. Check copyright notices.
-    Then Beyond.
-    Remember to link the poem.
+    Then "Beyond".
+    Add the related poem. Link it.
+    Eventually I'm going to have to go over all the header illos and see which choices make sense and which don't. I don't have good specific choices for every story yet, especially not in the Darkening. I'll probably leave some with a general pic for the era until I can find more art. And the piece I have for a general Darkening pic needs some work.
