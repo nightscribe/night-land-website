@@ -1,14 +1,14 @@
 # Night Land Website
 
-2026-12-31
+2027-1-1
 
-    Happy Epiphany!
+    Happy New Year!
     Sitewide fixed spelling of Mr. Marchese's name.
-    Proofread part I of Heaven Sent.
+    Proofread parts I & II of Heaven Sent. Fixed bad link on Last Redoubt subindex. Added story length (it's a novella).
 
 TO DO NEXT:
     Add header illos for "Eikon".
-    Proofread "Heaven Sent", the last 3 parts. Link from Last Redoubt subindex. Link to Gregg Marchese's Night Wrights page if it exists; if not, make and do so. Check links.
+    Proofread "Heaven Sent", the last 2 parts. Link from Last Redoubt subindex. Check links.
     Change header illos. Check copyright notices.
     Then "Beyond".
     Add the related poem. Link it.
